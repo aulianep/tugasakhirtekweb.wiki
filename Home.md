@@ -24,3 +24,5 @@ Minggu ketujuh
 Note : roadmap yang dibuat dapat berubah sewaktu waktu, pengerjaannya pun bisa jadi tidak sama persis seperti yang sudah tertulis pada roadmap
 
 ![](https://user-images.githubusercontent.com/81349002/121386651-60a8da00-c974-11eb-8402-23415f193168.png)
+
+https://user-images.githubusercontent.com/81349002/121400247-91dbd700-c981-11eb-8457-b6c61fbb8900.png
