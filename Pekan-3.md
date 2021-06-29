@@ -1,4 +1,6 @@
 Membuat tampilan Login dan Register serta mengedit design halaman web
-(![image](https://user-images.githubusercontent.com/81349002/123843356-07f9ab00-d93c-11eb-9d4c-8a7369d19f0d.png) ![image](https://user-images.githubusercontent.com/81349002/123843459-1ea00200-d93c-11eb-8194-86cf2950f6ed.png))
+https://user-images.githubusercontent.com/81349002/123843356-07f9ab00-d93c-11eb-9d4c-8a7369d19f0d.png 
+https://user-images.githubusercontent.com/81349002/123843459-1ea00200-d93c-11eb-8194-86cf2950f6ed.png
 Berikut ini merupakan codingan untuk login dan register
-![](https://user-images.githubusercontent.com/81349002/123845136-06c97d80-d93e-11eb-9376-ef69569aa2bc.png)
+https://user-images.githubusercontent.com/81349002/123845136-06c97d80-d93e-11eb-9376-ef69569aa2bc.png
+https://user-images.githubusercontent.com/81349002/123845259-2f517780-d93e-11eb-8150-9bc7ec7acdce.png
