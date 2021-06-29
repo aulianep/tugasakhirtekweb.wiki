@@ -6,3 +6,4 @@ Berikut ini merupakan codingan untuk login dan register
 ![image](https://user-images.githubusercontent.com/81349002/123845259-2f517780-d93e-11eb-8150-9bc7ec7acdce.png)
 ![image](https://user-images.githubusercontent.com/81349002/123845338-442e0b00-d93e-11eb-837b-a03cba7d1129.png)
 ![image](https://user-images.githubusercontent.com/81349002/123845408-59a33500-d93e-11eb-8139-b1ffd6bc9dbd.png)
+Untuk design codingan design backgroundnya saya menggunakan image, sehingga tampilannya lebih menarik
